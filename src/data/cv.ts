@@ -7,8 +7,8 @@ import type { Locale } from "@/i18n/config";
  * est lue sur le disque au build, elle suit donc toute mise à jour du fichier.
  */
 const CV_FILES: Record<Locale, string> = {
-  fr: "/cv/eliot-pechdimaldji-cv-fr.pdf",
-  en: "/cv/eliot-pechdimaldji-cv-en.pdf",
+  fr: "/cv/CV_PECHDIMALDJI_Eliot_FR.pdf",
+  en: "/cv/CV_PECHDIMALDJI_Eliot_EN.pdf",
 };
 
 export type CvFile = { lang: Locale; href: string; bytes: number };
